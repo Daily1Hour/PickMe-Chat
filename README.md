@@ -358,15 +358,15 @@ Chat-Service
 | --------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ---------------- |
 | Backend   | [/Chat-Service--Backend/tree/graphql](https://github.com/NarciSource/Chat-Service--Backend/tree/graphql)   | GraphQL + Redis 기반 실시간 채팅 서버             | graphql / v2.3.0 |
 | Frontend  | [/Chat-Service--Frontend/tree/graphql](https://github.com/NarciSource/Chat-Service--Frontend/tree/graphql) | Vue + Vite 클라이언트                             | graphql / v2.2.0 |
-| Consumers | [/Chat-GraphQL/tree/consumers](https://github.com/NarciSource/Chat-GraphQL/tree/consumers)                 | Redis-Streams에서 DynamoDB/Elasticsearch로 동기화 | main / v2.0.0    |
-| Infra     | [/Chat-GraphQL/tree/infra](https://github.com/NarciSource/Chat-GraphQL/tree/infra)                         | 인프라 정의                                       | main / v1.3.0    |
+| Consumers | [/PickMe-Chat/tree/consumers](https://github.com/Daily1Hour/PickMe-Chat/tree/consumers)                    | Redis-Streams에서 DynamoDB/Elasticsearch로 동기화 | main / v2.0.0    |
+| Infra     | [/PickMe-Chat/tree/infra](https://github.com/Daily1Hour/PickMe-Chat/tree/infra)                            | 인프라 정의                                       | main / v1.3.0    |
 
 ## 🚀 실행 방법
 
 ```sh
-$ git clone https://github.com/NarciSource/Chat-GraphQL.git
+$ git clone https://github.com/Daily1Hour/PickMe-Chat.git
 
-$ cd Chat-GraphQL
+$ cd PickMe-Chat
 
 $ docker-compose up -d
 ```
